@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CITYPUNKS — Open World Cyberpunk RPG | Powered by JSS Noida</title>
+  <meta name="description" content="CITYPUNKS is a free-to-play open world cyberpunk RPG. 12 districts, infinite factions, no limits. Powered by JSS Noida.">
+  <meta name="keywords" content="CITYPUNKS, cyberpunk, RPG, open world, free to play, JSS Noida">
+  <meta property="og:title" content="CITYPUNKS — No Laws. No Limits.">
+  <meta property="og:description" content="Enter the city that never forgives. Free-to-play cyberpunk RPG.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔴</text></svg>">
+</head>
+<body>
+
+  <!-- Ambient glow orbs -->
+  <div class="glow-orbs">
+    <div class="glow-orb glow-orb--r"></div>
+    <div class="glow-orb glow-orb--c"></div>
+    <div class="glow-orb glow-orb--p"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo" id="nav-logo">CITY<span>PUNKS</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" id="nav-play">Play</a></li>
+        <li><a href="#features" id="nav-story">Story</a></li>
+        <li><a href="#features" id="nav-world">World</a></li>
+        <li><a href="#news" id="nav-news">News</a></li>
+        <li><a href="#cta" id="nav-community">Community</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#cta" class="btn btn--primary" id="nav-play-btn">Play Now</a>
+      </div>
+      <div class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <!-- TRAILER MODAL -->
+  <div class="trailer-modal" id="trailerModal">
+    <div class="trailer-modal-backdrop" id="trailerBackdrop"></div>
+    <div class="trailer-modal-content">
+      <button class="trailer-close" id="trailerClose" aria-label="Close trailer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="trailer-wrapper">
+        <video id="trailerVideo" controls playsinline poster="assets/hero-bg.png">
+          <source src="assets/City_Punk_Game_Clip_Generated.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="trailer-label">CITYPUNKS — OFFICIAL GAMEPLAY TRAILER</p>
+    </div>
+  </div>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <video id="heroBgVideo" autoplay muted loop playsinline poster="assets/hero-bg.png">
+        <source src="assets/City_Punk_Game_Clip_Generated.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-eyebrow">OPEN WORLD CYBERPUNK RPG · 2026</p>
+        <h1 class="hero-title">NO LAWS.<br>NO LIMITS.</h1>
+        <p class="hero-desc">Welcome to the city that never sleeps — and never forgives. Explore 12 ruthless districts, forge alliances with infinite factions, and carve your legacy in neon and blood.</p>
+        <div class="hero-actions">
+          <a href="#cta" class="btn btn--primary" id="hero-play-btn">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><polygon points="3,1 13,8 3,15"/></svg>
+            Play Free Now
+          </a>
+          <button class="btn btn--ghost trailer-trigger" id="hero-trailer-btn">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/><polygon points="6.5,5 11,8 6.5,11" fill="currentColor"/></svg>
+            Watch the Trailer
+          </button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <p class="hero-stat-label">Available On</p>
+          <div class="hero-platforms">
+            <span class="platform-badge">PC</span>
+            <span class="platform-badge">PS5</span>
+            <span class="platform-badge">XBOX</span>
+          </div>
+        </div>
+        <div class="hero-stat">
+          <p class="hero-stat-label">Critic Score</p>
+          <p class="hero-stat-value"><span class="star">★★★★</span>★ &nbsp;9.4 / 10</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features-header reveal">
+        <p class="eyebrow">ROOT ACCESS</p>
+        <h2 class="section-title">BUILT DIFFERENT.</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal" id="feature-openworld">
+          <div class="feature-card-img">
+            <img src="assets/feature-openworld.png" alt="Open world exploration in CITYPUNKS" loading="lazy">
+          </div>
+          <div class="feature-card-body">
+            <p class="feature-num">01 //</p>
+            <h3 class="feature-card-title">Open World Exploration</h3>
+            <p class="feature-card-desc">Traverse a sprawling, vertically layered megacity with no loading screens. From the neon-drenched sky bridges to the lawless undercity — every corner hides a story.</p>
+            <a href="#" class="feature-link" id="feature-openworld-link">Read More <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+        <div class="feature-card reveal" id="feature-factions">
+          <div class="feature-card-img">
+            <img src="assets/feature-factions.png" alt="Deep faction system in CITYPUNKS" loading="lazy">
+          </div>
+          <div class="feature-card-body">
+            <p class="feature-num">02 //</p>
+            <h3 class="feature-card-title">Deep Faction System</h3>
+            <p class="feature-card-desc">Align with corporate overlords, underground rebels, or rogue AIs. Every choice shifts the power balance across all 12 districts — and there's no going back.</p>
+            <a href="#" class="feature-link" id="feature-factions-link">Read More <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news" id="news">
+    <div class="container">
+      <div class="news-header reveal">
+        <div>
+          <p class="eyebrow">DISPATCH</p>
+          <h2 class="section-title">LATEST FROM THE CITY.</h2>
+        </div>
+        <div class="news-header-right">
+          <a href="#" id="news-view-all">View All <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-card reveal" id="news-1">
+          <div class="news-card-img"><img src="assets/news-update.png" alt="Season 4 Blackout Protocol" loading="lazy"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="news-tag news-tag--cyan">UPDATE</span>
+              <span class="news-date">April 18, 2026</span>
+            </div>
+            <h3 class="news-card-title">Season 4: "Blackout Protocol" Drops Next Week</h3>
+            <p class="news-card-excerpt">The entire Northside grid goes dark. New district, new weapons, new enemies. Are you ready for total blackout?</p>
+          </div>
+        </article>
+        <article class="news-card reveal" id="news-2">
+          <div class="news-card-img"><img src="assets/news-patch.png" alt="Patch 3.7.2 cyberware overhaul" loading="lazy"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="news-tag news-tag--red">PATCH</span>
+              <span class="news-date">April 12, 2026</span>
+            </div>
+            <h3 class="news-card-title">Patch 3.7.2 — Cyberware Overhaul &amp; Balance Fixes</h3>
+            <p class="news-card-excerpt">Major rebalance to Mantis Blades, Gorilla Arms, and all Tier-4 implants. Plus 40+ bug fixes across all platforms.</p>
+          </div>
+        </article>
+        <article class="news-card reveal" id="news-3">
+          <div class="news-card-img"><img src="assets/news-feature.png" alt="Community spotlight missions" loading="lazy"></div>
+          <div class="news-card-body">
+            <div class="news-card-meta">
+              <span class="news-tag news-tag--purple">FEATURE</span>
+              <span class="news-date">April 5, 2026</span>
+            </div>
+            <h3 class="news-card-title">Community Spotlight: The Best Player-Made Missions</h3>
+            <p class="news-card-excerpt">From heist epics to noir detective stories — the community's creativity knows no bounds. Here are this month's top picks.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="cta">
+    <div class="cta-glow"></div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <p class="eyebrow cta-eyebrow">FREE TO PLAY · NO PAY TO WIN</p>
+        <h2 class="cta-title">THE CITY<br>NEEDS YOU.</h2>
+        <p class="cta-subtitle">Join over 2 million players already carving their name into the city's neon-lit history. Your story starts now.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn btn--primary" id="cta-play-btn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><polygon points="3,1 13,8 3,15"/></svg> Play Free Now</a>
+          <button class="btn btn--ghost trailer-trigger" id="cta-trailer-btn">Watch the Trailer</button>
+        </div>
+        <div class="cta-platforms">
+          <span class="platform-badge">PC</span>
+          <span class="platform-badge">PS5</span>
+          <span class="platform-badge">XBOX</span>
+          <span class="platform-badge">SWITCH 2</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-brand-title">CITY<span>PUNKS</span></p>
+          <p class="footer-brand-desc">An open-world cyberpunk RPG. No rules, no limits, no mercy. The city is yours to burn — or to build.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Game</h4>
+          <ul>
+            <li><a href="#" id="footer-overview">Overview</a></li>
+            <li><a href="#" id="footer-districts">Districts</a></li>
+            <li><a href="#" id="footer-factions">Factions</a></li>
+            <li><a href="#" id="footer-cyberware">Cyberware</a></li>
+            <li><a href="#" id="footer-roadmap">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Community</h4>
+          <ul>
+            <li><a href="#" id="footer-forums">Forums</a></li>
+            <li><a href="#" id="footer-discord">Discord</a></li>
+            <li><a href="#" id="footer-reddit">Reddit</a></li>
+            <li><a href="#" id="footer-fanart">Fan Art</a></li>
+            <li><a href="#" id="footer-creators">Creators</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Company</h4>
+          <ul>
+            <li><a href="#" id="footer-about">About Us</a></li>
+            <li><a href="#" id="footer-careers">Careers</a></li>
+            <li><a href="#" id="footer-press">Press Kit</a></li>
+            <li><a href="#" id="footer-blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Support</h4>
+          <ul>
+            <li><a href="#" id="footer-help">Help Center</a></li>
+            <li><a href="#" id="footer-bug">Bug Report</a></li>
+            <li><a href="#" id="footer-sysreq">System Reqs</a></li>
+            <li><a href="#" id="footer-contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 CITYPUNKS Interactive. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#" id="footer-privacy">Privacy Policy</a>
+          <a href="#" id="footer-terms">Terms of Service</a>
+          <a href="#" id="footer-cookies">Cookie Settings</a>
+        </div>
+      </div>
+      <!-- Powered by JSS Noida -->
+      <div class="powered-by">
+        <span>Powered by <span class="jss">JSS NOIDA</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* === Navbar scroll effect === */
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    }, { passive: true });
+
+    /* === Mobile hamburger toggle === */
+    const hamburger = document.getElementById('navHamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+    });
+    hamburger.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hamburger.click(); }
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        document.body.style.overflow = '';
+      });
+    });
+
+    /* === Scroll reveal (IntersectionObserver) === */
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach((el, i) => {
+      el.style.transitionDelay = `${i * 80}ms`;
+      revealObserver.observe(el);
+    });
+
+    /* === Smooth scroll for all anchor links === */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href === '#') return;
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          const offset = navbar.offsetHeight + 10;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* === Active nav link highlight on scroll === */
+    const sections = document.querySelectorAll('section[id]');
+    const navAnchors = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const top = section.offsetTop - 120;
+        if (window.scrollY >= top) current = section.getAttribute('id');
+      });
+      navAnchors.forEach(a => {
+        a.style.color = '';
+        if (a.getAttribute('href') === '#' + current) a.style.color = '#fff';
+      });
+    }, { passive: true });
+
+    /* === Parallax on hero background video === */
+    const heroBgVideo = document.getElementById('heroBgVideo');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY < window.innerHeight) {
+        heroBgVideo.style.transform = `translateY(${window.scrollY * 0.2}px) scale(1.1)`;
+      }
+    }, { passive: true });
+
+    /* === Trailer Modal === */
+    const trailerModal = document.getElementById('trailerModal');
+    const trailerVideo = document.getElementById('trailerVideo');
+    const trailerClose = document.getElementById('trailerClose');
+    const trailerBackdrop = document.getElementById('trailerBackdrop');
+
+    function openTrailer() {
+      trailerModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      trailerVideo.currentTime = 0;
+      trailerVideo.play();
+    }
+    function closeTrailer() {
+      trailerModal.classList.remove('active');
+      document.body.style.overflow = '';
+      trailerVideo.pause();
+    }
+
+    document.querySelectorAll('.trailer-trigger').forEach(btn => {
+      btn.addEventListener('click', (e) => { e.preventDefault(); openTrailer(); });
+    });
+    trailerClose.addEventListener('click', closeTrailer);
+    trailerBackdrop.addEventListener('click', closeTrailer);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && trailerModal.classList.contains('active')) closeTrailer();
+    });
+
+    /* === Counter animation for CTA stats === */
+    function animateValue(el, start, end, duration) {
+      let startTime = null;
+      const step = (timestamp) => {
+        if (!startTime) startTime = timestamp;
+        const progress = Math.min((timestamp - startTime) / duration, 1);
+        const value = Math.floor(progress * (end - start) + start);
+        el.textContent = value.toLocaleString();
+        if (progress < 1) window.requestAnimationFrame(step);
+      };
+      window.requestAnimationFrame(step);
+    }
+
+    console.log('%c CITYPUNKS %c Powered by JSS Noida ', 
+      'background:#E6003A;color:#fff;font-weight:bold;font-size:14px;padding:4px 8px;', 
+      'background:#050505;color:#00E5FF;font-weight:bold;font-size:14px;padding:4px 8px;border:1px solid #00E5FF;');
+  </script>
+</body>
+</html>
